@@ -1,6 +1,6 @@
-import landscapeHeroImage from './assets/portfolio-hero-landscape.png'
-import desktopHeroImage from './assets/portfolio-hero.png'
-import portraitHeroImage from './assets/portfolio-hero-portrait.png'
+import landscapeHeroImage from './assets/hero-landscape.png'
+import desktopHeroImage from './assets/hero.png'
+import portraitHeroImage from './assets/hero-portrait.png'
 import './App.css'
 
 function App() {
@@ -17,7 +17,7 @@ function App() {
         />
         <img
           src={desktopHeroImage}
-          alt="Illustrated portfolio landing page for Derick Castillo, showing portfolio navigation, a portrait, and a cappuccino."
+          alt="Illustrated portfolio landing page for Derick Castillo, featuring portfolio navigation, a portrait, and a Learn More button."
         />
       </picture>
     </main>
