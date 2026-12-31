@@ -17,7 +17,7 @@ function App() {
         />
         <img
           src={desktopHeroImage}
-          alt="Illustrated portfolio landing page for Derick Castillo, featuring portfolio navigation, a portrait, and a Learn More button."
+          alt="Portfolio hero artwork for Derick Castillo, featuring a portrait, professional introduction, and Learn More button."
         />
       </picture>
     </main>
